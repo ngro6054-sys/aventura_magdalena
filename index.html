@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las Claves del Tiempo: Zona Bananera 1928 - Edición Infantil y Animada</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Special+Elite&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Source Sans 3', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                        display: ['Fredoka', 'sans-serif'],
+                        typewriter: ['Special Elite', 'monospace'],
+                    },
+                    colors: {
+                        'newsprint': '#fffdf9',
+                        'newsprint-dark': '#fef3c7',
+                        'vintage-ink': '#1c1b18',
+                        'colombia-emerald': '#0b6623',
+                        'banana-gold': '#facc15',
+                        'banana-yellow': '#fef08a',
+                        'terracotta': '#e11d48',
+                        'caribbean-blue': '#0284c7',
+                        'cafe-huila': '#78350f',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fffbeb;
+            color: #1c1b18;
+            background-image: radial-gradient(#fde68a 1.2px, transparent 1.2px);
+            background-size: 24px 24px;
+        }
+        .kid-card {
+            background-color: #ffffff;
+            border: 3px solid #78350f;
+            border-radius: 1.5rem;
+            box-shadow: 6px 6px 0px #78350f;
+            transition: all 0.2s ease-in-out;
+        }
+        .kid-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 8px 8px 0px #78350f;
+        }
+        .kid-btn {
+            border: 3px solid #1c1b18;
+            border-radius: 9999px;
+            box-shadow: 4px 4px 0px #1c1b18;
+            transition: all 0.15s ease;
+        }
+        .kid-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 6px 6px 0px #1c1b18;
+        }
+        .kid-btn:active {
+            transform: translateY(2px);
+            box-shadow: 2px 2px 0px #1c1b18;
+        }
+        @keyframes bounceSlow {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-bounce-slow {
+            animation: bounceSlow 3s ease-in-out infinite;
+        }
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(-3deg); }
+            75% { transform: rotate(3deg); }
+        }
+        .animate-wiggle:hover {
+            animation: wiggle 0.4s ease-in-out infinite;
+        }
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fef08a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #e11d48;
+            border-radius: 5px;
+            border: 2px solid #fef08a;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-terracotta selection:text-white">
+
+    <nav class="fixed w-full z-50 bg-[#fffbeb]/95 backdrop-blur-md border-b-4 border-amber-900 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <div class="w-12 h-12 bg-terracotta text-white rounded-2xl flex items-center justify-center font-display font-bold text-2xl shadow-md border-2 border-stone-900 animate-wiggle">
+                        🍌
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-xl text-stone-900 tracking-wider block">¡EXTRA, COLOMBIA!</span>
+                        <span class="text-xs uppercase font-typewriter text-terracotta tracking-widest block">Detectives 1928</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-6 items-center font-display font-bold text-stone-800 text-sm">
+                    <a href="#contexto" class="hover:text-terracotta transition-colors">🌟 Misión</a>
+                    <a href="#simulador" class="hover:text-terracotta transition-colors">⚡ Telégrafo</a>
+                    <a href="#marchas2020" class="hover:text-terracotta transition-colors text-terracotta">✊ Ecos de Paz</a>
+                    <a href="#trivia" class="hover:text-terracotta transition-colors">🎮 Reto Quiz</a>
+                    <a href="#narrativa" class="hover:text-terracotta transition-colors">🦜 Kuntur</a>
+                    <a href="#transmedia" class="hover:text-terracotta transition-colors">🎒 Mochila</a>
+                    <a href="#fases" class="hover:text-terracotta transition-colors">🗺️ Ruta</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="text-stone-900 hover:text-terracotta focus:outline-none p-2 bg-amber-200 rounded-xl border-2 border-stone-900" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-[#fffbeb] border-b-4 border-amber-900 shadow-lg">
+            <div class="px-4 py-4 space-y-3 font-display font-bold flex flex-col">
+                <a href="#contexto" class="py-1.5 text-stone-800 hover:text-terracotta">🌟 Misión</a>
+                <a href="#simulador" class="py-1.5 text-stone-800 hover:text-terracotta">⚡ Telégrafo</a>
+                <a href="#marchas2020" class="py-1.5 text-terracotta">✊ Ecos de Paz</a>
+                <a href="#trivia" class="py-1.5 text-stone-800 hover:text-terracotta">🎮 Reto Quiz</a>
+                <a href="#narrativa" class="py-1.5 text-stone-800 hover:text-terracotta">🦜 Kuntur</a>
+                <a href="#transmedia" class="py-1.5 text-stone-800 hover:text-terracotta">🎒 Mochila</a>
+                <a href="#fases" class="py-1.5 text-stone-800 hover:text-terracotta">🗺️ Ruta</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative pt-36 pb-24 lg:pt-48 lg:pb-36 overflow-hidden bg-gradient-to-b from-amber-700 to-amber-900 text-white border-b-8 border-banana-gold text-center">
+        <div class="absolute inset-0 z-0 opacity-10">
+            <div class="w-full h-full bg-[radial-gradient(#facc15_2px,transparent_2px)] [background-size:28px_28px]"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div onclick="openCondorChat()" class="inline-flex items-center gap-3 bg-stone-900 border-4 border-banana-gold px-6 py-3 rounded-full mb-8 text-banana-gold cursor-pointer hover:bg-stone-800 transition-all shadow-2xl animate-bounce-slow group">
+                <div class="w-10 h-10 rounded-full bg-banana-gold text-stone-900 flex items-center justify-center font-bold text-lg shadow-md animate-wiggle">
+                    🦅
+                </div>
+                <span class="font-display text-sm tracking-wider uppercase font-bold">¡Hola! Soy Kuntur, haz clic para hablar conmigo</span>
+                <i class="fas fa-smile-beam text-banana-gold animate-bounce ml-1 text-lg"></i>
+            </div>
+
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-display font-black mb-6 leading-tight tracking-wide drop-shadow-md">
+                ¡AVENTURA EN EL MAGDALENA: <br>
+                <span class="text-banana-gold italic font-serif">Cien Años de Historias y Bananos!</span>
+            </h1>
+            <p class="mt-4 text-lg md:text-2xl text-amber-100 max-w-3xl mx-auto font-sans font-semibold leading-relaxed">
+                ¡Conviértete en un detective escolar, decodifica telegramas secretos y descubre el poder de la amistad, la música y los derechos en Colombia!
+            </p>
+            <div class="mt-10 flex flex-wrap justify-center gap-4">
+                <a href="#simulador" class="kid-btn bg-terracotta hover:bg-rose-600 text-white font-display font-bold text-lg py-4 px-8 shadow-lg transition-all flex items-center gap-3">
+                    <i class="fas fa-bolt text-banana-gold"></i> ¡Probar el Telégrafo!
+                </a>
+                <a href="#trivia" class="kid-btn bg-banana-gold hover:bg-yellow-300 text-stone-900 font-display font-bold text-lg py-4 px-8 shadow-lg transition-all flex items-center gap-3">
+                    <i class="fas fa-gamepad text-terracotta"></i> ¡Jugar el Reto Quiz!
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-24">
+        
+        <section id="contexto" class="scroll-mt-24">
+            <div class="text-center mb-12">
+                <span class="font-display text-sm text-terracotta uppercase tracking-widest block mb-2 font-bold">🚀 Misión Secreta Escolar</span>
+                <h2 class="text-3xl md:text-5xl font-display font-black text-stone-900">¿Quiénes Somos en esta Aventura?</h2>
+                <p class="text-stone-700 mt-2 font-sans font-semibold text-lg">¡Haz clic en cada súper poder de detective para descubrirlos!</p>
+                <div class="h-2 w-32 bg-terracotta mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div onclick="openCardModal('¡Super Detectives!', 'Estudiantes de 5to grado listos para investigar la historia de 1928 con ojos curiosos, alegría y mucho respeto por los derechos humanos.')" class="kid-card p-6 cursor-pointer bg-gradient-to-br from-white to-amber-50">
+                    <div class="w-14 h-14 bg-amber-500 text-white rounded-2xl flex items-center justify-center text-3xl mb-4 shadow border-2 border-stone-900 animate-wiggle">
+                        🕵️‍♂️
+                    </div>
+                    <h3 class="font-display font-bold text-xl mb-2 text-stone-900 flex justify-between items-center">Detectives <i class="fas fa-star text-amber-500 text-sm"></i></h3>
+                    <p class="text-stone-700 text-sm font-sans font-medium">Equipos de 5to de primaria listos para la acción.</p>
+                </div>
+
+                <div onclick="openCardModal('¡Magdalena y Territorio!', 'Un viaje por los ríos, las sabanas del Caribe colombiano y las vías del tren donde germinan las historias más increíbles.')" class="kid-card p-6 cursor-pointer bg-gradient-to-br from-white to-emerald-50">
+                    <div class="w-14 h-14 bg-emerald-600 text-white rounded-2xl flex items-center justify-center text-3xl mb-4 shadow border-2 border-stone-900 animate-wiggle">
+                        🌴
+                    </div>
+                    <h3 class="font-display font-bold text-xl mb-2 text-stone-900 flex justify-between items-center">El Magdalena <i class="fas fa-star text-amber-500 text-sm"></i></h3>
+                    <p class="text-stone-700 text-sm font-sans font-medium">Geografía mágica, bananos y sabanas.</p>
+                </div>
+
+                <div onclick="openCardModal('¡La Huelga de 1928!', 'La historia de los trabajadores que exigían contratos justos, salud y descanso dominical cantando y uniendo a sus familias.')" class="kid-card p-6 cursor-pointer bg-gradient-to-br from-white to-yellow-50">
+                    <div class="w-14 h-14 bg-banana-gold text-stone-900 rounded-2xl flex items-center justify-center text-3xl mb-4 shadow border-2 border-stone-900 animate-wiggle">
+                        🚂
+                    </div>
+                    <h3 class="font-display font-bold text-xl mb-2 text-stone-900 flex justify-between items-center">Historia 1928 <i class="fas fa-star text-amber-500 text-sm"></i></h3>
+                    <p class="text-stone-700 text-sm font-sans font-medium">Memoria de los trabajadores y sus derechos.</p>
+                </div>
+
+                <div onclick="openCardModal('¡Periodismo Divertido!', 'Creamos podcasts en audio, cómics coloridos, mapas interactivos y nuestra propia revista web escolar para toda la familia.')" class="kid-card p-6 cursor-pointer bg-gradient-to-br from-white to-rose-50">
+                    <div class="w-14 h-14 bg-terracotta text-white rounded-2xl flex items-center justify-center text-3xl mb-4 shadow border-2 border-stone-900 animate-wiggle">
+                        🎙️
+                    </div>
+                    <h3 class="font-display font-bold text-xl mb-2 text-stone-900 flex justify-between items-center">Super Medios <i class="fas fa-star text-amber-500 text-sm"></i></h3>
+                    <p class="text-stone-700 text-sm font-sans font-medium">Podcasts, cómics y revista digital.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="simulador" class="scroll-mt-24">
+            <div class="kid-card p-8 lg:p-12 bg-gradient-to-br from-stone-900 to-amber-950 text-white shadow-2xl border-4 border-amber-500">
+                <div class="max-w-3xl mx-auto text-center mb-10">
+                    <span class="text-banana-gold font-display text-sm uppercase tracking-widest block mb-2 font-bold">⚡ Estación Telegráfica de Ciénaga 1928</span>
+                    <h2 class="text-3xl md:text-5xl font-display font-black">¡El Telégrafo Mágico del Caribe!</h2>
+                    <p class="text-amber-200 mt-2 font-sans text-lg">Haz clic en los botones para recibir los mensajes secretos de la época.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto mb-8">
+                    <button onclick="loadTelegram(1)" id="btn-tel-1" class="kid-btn p-5 bg-amber-900/80 border-2 border-amber-400 text-left transition-all hover:bg-amber-800 shadow-lg font-display font-bold">
+                        <span class="text-xs text-banana-gold block mb-1">📡 MENSAJE #01</span>
+                        <h4 class="text-base text-white">🚂 El Tren del Banano</h4>
+                    </button>
+                    <button onclick="loadTelegram(2)" id="btn-tel-2" class="kid-btn p-5 bg-amber-900/80 border-2 border-amber-400 text-left transition-all hover:bg-amber-800 shadow-lg font-display font-bold">
+                        <span class="text-xs text-banana-gold block mb-1">📜 MENSAJE #02</span>
+                        <h4 class="text-base text-white">📝 Pliego de Peticiones</h4>
+                    </button>
+                    <button onclick="loadTelegram(3)" id="btn-tel-3" class="kid-btn p-5 bg-amber-900/80 border-2 border-amber-400 text-left transition-all hover:bg-amber-800 shadow-lg font-display font-bold">
+                        <span class="text-xs text-banana-gold block mb-1">🌟 MENSAJE #03</span>
+                        <h4 class="text-base text-white">🕊️ Palabra y Memoria</h4>
+                    </button>
+                </div>
+
+                <div class="max-w-2xl mx-auto bg-amber-50 text-stone-900 p-8 rounded-3xl shadow-2xl border-4 border-dashed border-terracotta relative">
+                    <div class="absolute -top-4 right-8 bg-terracotta text-white text-xs uppercase font-display font-bold px-4 py-1.5 rounded-full shadow-lg border-2 border-stone-900 animate-bounce">
+                        Magdalena • 1928 🍌
+                    </div>
+                    <div id="telegram-screen" class="font-typewriter text-lg md:text-xl leading-relaxed min-h-[140px] flex items-center justify-center text-center text-stone-900 font-bold p-4">
+                        ¡Elige un telegrama arriba para escuchar la transmisión en código!
+                    </div>
+                    <div class="mt-6 pt-4 border-t-2 border-amber-200 flex justify-between items-center text-xs text-stone-800 font-display font-bold">
+                        <span>Línea Activa: <strong class="text-emerald-700 font-typewriter">Santa Marta ⇄ Ciénaga</strong></span>
+                        <button onclick="playMorseSound()" class="kid-btn bg-stone-900 hover:bg-stone-800 text-banana-gold px-4 py-2 transition-all flex items-center gap-2 shadow font-bold">
+                            <i class="fas fa-volume-up text-base"></i> 🔊 ¡Sonido Morse!
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="marchas2020" class="scroll-mt-24">
+            <div class="text-center mb-12">
+                <span class="font-display text-sm text-terracotta uppercase tracking-widest block mb-2 font-bold">🤝 Puentes de Paz en Colombia</span>
+                <h2 class="text-3xl md:text-5xl font-display font-black text-stone-900">Ecos de Plaza en Plaza: ¡Jóvenes y Memoria Viva!</h2>
+                <p class="text-stone-700 mt-2 font-sans font-semibold text-lg max-w-3xl mx-auto">Cómo las marchas pacíficas recientes (2019-2020) y la memoria de jóvenes como <strong>Dilan Cruz</strong> nos enseñan a cuidar los sueños, la educación y la vida.</p>
+                <div class="h-2 w-32 bg-terracotta mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-10">
+                <div class="kid-card p-6 lg:p-8 flex flex-col justify-between bg-gradient-to-br from-white to-orange-50">
+                    <div>
+                        <div class="w-14 h-14 bg-terracotta text-white rounded-2xl flex items-center justify-center text-2xl mb-4 shadow border-2 border-stone-900 animate-wiggle">
+                            🥁
+                        </div>
+                        <h3 class="font-display font-bold text-2xl mb-3 text-stone-900">¡Canto en las Calles!</h3>
+                        <p class="text-stone-700 text-base font-sans font-medium leading-relaxed mb-4">
+                            En las movilizaciones del Paro Nacional (2019-2020), las plazas colombianas se llenaron de música, batucadas, arte y pancartas pidiendo un futuro con más oportunidades y respeto para todos.
+                        </p>
+                    </div>
+                    <div class="bg-amber-100 p-4 rounded-2xl border-2 border-stone-900 text-xs text-stone-900 font-display font-bold">
+                        ✨ "La protesta pacífica es un derecho para construir país."
+                    </div>
+                </div>
+
+                <div class="kid-card p-6 lg:p-8 flex flex-col justify-between border-4 border-terracotta bg-gradient-to-br from-white to-rose-50">
+                    <div>
+                        <div class="w-14 h-14 bg-amber-400 text-stone-900 rounded-2xl flex items-center justify-center text-2xl mb-4 shadow border-2 border-stone-900 animate-wiggle">
+                            🌱
+                        </div>
+                        <h3 class="font-display font-bold text-2xl mb-3 text-stone-900">Dilan Cruz y los Sueños</h3>
+                        <p class="text-stone-700 text-base font-sans font-medium leading-relaxed mb-4">
+                            <strong>Dilan Mauricio Cruz Medina</strong> (18 años), joven bachiller que estaba a punto de recibir su grado en noviembre de 2019 en Bogotá, es hoy un símbolo nacional de los anhelos de la juventud y del llamado urgente a la no violencia escolar y social.
+                        </p>
+                    </div>
+                    <div class="bg-terracotta text-white p-3 rounded-2xl text-xs font-display font-bold border-2 border-stone-900 text-center shadow">
+                        <i class="fas fa-heart mr-1"></i> ¡Arte, poesía y memoria en las paredes de Colombia!
+                    </div>
+                </div>
+
+                <div class="kid-card p-6 lg:p-8 flex flex-col justify-between bg-gradient-to-br from-white to-blue-50">
+                    <div>
+                        <div class="w-14 h-14 bg-sky-500 text-white rounded-2xl flex items-center justify-center text-2xl mb-4 shadow border-2 border-stone-900 animate-wiggle">
+                            📚
+                        </div>
+                        <h3 class="font-display font-bold text-2xl mb-3 text-stone-900">¡Escuela de Paz!</h3>
+                        <p class="text-stone-700 text-base font-sans font-medium leading-relaxed mb-4">
+                            Conversar sobre esto en 5° grado nos ayuda a entender que dialogar resuelve los conflictos, que la empatía nos une y que el colegio es nuestro mejor territorio de paz.
+                        </p>
+                    </div>
+                    <div class="bg-amber-100 p-4 rounded-2xl border-2 border-stone-900 text-xs text-stone-900 font-display font-bold">
+                        Construyendo tejido social con alegría y respeto.
+                    </div>
+                </div>
+            </div>
+
+            <div class="kid-card bg-gradient-to-r from-stone-900 to-amber-950 text-white p-8 lg:p-10 border-4 border-amber-500 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
+                <div>
+                    <span class="text-banana-gold font-display text-xs uppercase tracking-widest block mb-2 font-bold">💡 Reto para el Salón de Clases</span>
+                    <h4 class="text-2xl md:text-3xl font-display font-black">¿Cómo podemos transformar nuestras diferencias en ideas creativas para el colegio?</h4>
+                    <p class="text-amber-200 font-sans text-sm mt-2 font-semibold">¡Uniendo la historia de 1928 con crónicas escolares, coplas y escucha activa!</p>
+                </div>
+                <button onclick="openCardModal('¡Guía Docente Animada!', 'Conectar la historia de 1928 con las marchas recientes enseña a los niños a valorar la vida humana, los derechos constitucionales y la resolución pacífica con ternura pedagógica.')" class="kid-btn bg-terracotta hover:bg-rose-600 text-white font-display font-bold py-4 px-8 shadow transition-all whitespace-nowrap flex items-center gap-3 text-lg">
+                    <i class="fas fa-lightbulb text-banana-gold"></i> Ver Guía Docente
+                </button>
+            </div>
+        </section>
+
+        <section id="trivia" class="scroll-mt-24">
+            <div class="text-center mb-12">
+                <span class="font-display text-sm text-terracotta uppercase tracking-widest block mb-2 font-bold">🎮 Reto Histórico Nacional</span>
+                <h2 class="text-3xl md:text-5xl font-display font-black text-stone-900">¡El Gran Quiz de Detectives!</h2>
+                <p class="text-stone-700 mt-2 font-sans font-semibold text-lg max-w-2xl mx-auto">Pon a prueba tus súper poderes sobre la Zona Bananera y gana insignias doradas.</p>
+                <div class="h-2 w-32 bg-banana-gold mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="max-w-3xl mx-auto kid-card p-8 lg:p-12 shadow-2xl bg-white border-4 border-stone-900">
+                <div id="quiz-container">
+                    <div class="flex justify-between items-center mb-6 text-base font-display font-bold text-stone-900">
+                        <span id="quiz-progress-text" class="bg-amber-200 px-3 py-1 rounded-full border-2 border-stone-900">Pregunta 1 de 7</span>
+                        <span id="quiz-score-live" class="bg-emerald-200 px-3 py-1 rounded-full border-2 border-stone-900">Puntaje: 0 🏆</span>
+                    </div>
+                    <div class="w-full bg-stone-200 h-4 rounded-full mb-8 overflow-hidden border-2 border-stone-900 shadow-inner">
+                        <div id="quiz-bar" class="bg-terracotta h-full transition-all duration-300" style="width: 14.2%;"></div>
+                    </div>
+
+                    <div class="mb-8">
+                        <h3 id="quiz-question" class="text-xl md:text-3xl font-display font-bold text-stone-900 mb-6 leading-snug">
+                            ¿Cuál era el nombre de la compañía multinacional norteamericana en el Magdalena en 1928?
+                        </h3>
+                        <div id="quiz-options" class="space-y-4">
+                            <!-- Injected by JS -->
+                        </div>
+                    </div>
+
+                    <div id="quiz-feedback" class="hidden p-5 rounded-2xl mb-6 text-base font-sans font-bold border-2 border-stone-900"></div>
+
+                    <div class="flex justify-end">
+                        <button id="quiz-next-btn" onclick="nextQuizQuestion()" class="hidden kid-btn bg-stone-900 hover:bg-stone-800 text-white font-display font-bold px-8 py-4 transition-all shadow-lg flex items-center gap-3 text-lg">
+                            Siguiente Pregunta <i class="fas fa-arrow-right text-banana-gold"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="quiz-results" class="hidden text-center py-8">
+                    <div class="w-24 h-24 bg-banana-gold text-stone-900 rounded-full flex items-center justify-center text-5xl mx-auto mb-6 border-4 border-stone-900 shadow-xl animate-bounce">
+                        🏆
+                    </div>
+                    <h3 class="text-3xl md:text-4xl font-display font-black text-stone-900 mb-3">¡SuperDetective Estelar!</h3>
+                    <p id="quiz-final-message" class="text-stone-700 font-sans font-semibold text-lg mb-6">¡Has demostrado ser un auténtico guardián de nuestra memoria histórica con honores!</p>
+                    <div class="text-3xl font-display font-black text-terracotta mb-8 bg-amber-100 py-3 rounded-2xl border-2 border-stone-900 inline-block px-8" id="quiz-final-score">Puntaje: 7/7</div>
+                    <br>
+                    <button onclick="restartQuiz()" class="kid-btn bg-terracotta hover:bg-rose-600 text-white font-display font-bold px-8 py-4 transition-all shadow-lg text-lg">
+                        <i class="fas fa-redo mr-2"></i> ¡Jugar de Nuevo! 🍌
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="narrativa" class="scroll-mt-24">
+            <div class="bg-gradient-to-br from-amber-950 to-stone-900 rounded-3xl overflow-hidden shadow-2xl text-white border-4 border-amber-500">
+                <div class="grid grid-cols-1 lg:grid-cols-2">
+                    <div class="p-8 lg:p-16 flex flex-col justify-center">
+                        <span class="text-banana-gold font-display uppercase tracking-wider text-sm mb-3 block font-bold">🦜 Aventura Narrativa con Kuntur</span>
+                        <h2 class="text-3xl lg:text-5xl font-display font-black mb-6">El Secreto de la Mochila de Fique</h2>
+                        <p class="text-amber-100 mb-6 font-sans text-lg leading-relaxed font-medium">
+                            Cuentan los abuelos en Ciénaga que en las vías del tren quedaron mensajes y canciones por descubrir. Un viejo telegrafista y un simpático cóndor andino llamado <strong>Kuntur</strong> guardan secretos en una mochila tejida.
+                        </p>
+                        <p class="text-amber-200 mb-8 font-sans leading-relaxed text-base">
+                            Convertidos en <strong>Detectives de la Memoria</strong>, ¡los niños investigan, cantan coplas y publican los hallazgos con Kuntur!
+                        </p>
+                        
+                        <div class="bg-stone-900/90 rounded-2xl p-6 border-2 border-amber-400">
+                            <h4 class="font-display font-bold mb-3 flex items-center gap-3 text-banana-gold text-lg">
+                                <i class="fas fa-users text-terracotta"></i> Roles Superdivertidos en la Agencia
+                            </h4>
+                            <ul class="text-amber-100 font-sans text-base space-y-2 font-medium">
+                                <li>✍️ <strong>Cronista Estrella:</strong> ¡Escribe los titulares más geniales!</li>
+                                <li>🎙️ <strong>Voz del Magdalena:</strong> ¡Graba radionovelas y coplas musicales!</li>
+                                <li>🎨 <strong>Artista Plástico:</strong> ¡Dibuja cómics llenos de color e ingenio!</li>
+                                <li>💻 <strong>Maquetador Web:</strong> ¡Arma la revista digital final!</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-stone-900 p-8 lg:p-12 flex items-center justify-center relative border-t lg:border-t-0 lg:border-l-4 border-amber-500">
+                        <div class="space-y-6 w-full max-w-md">
+                            <div onclick="openCondorChat()" class="kid-card bg-amber-900 text-white p-6 rounded-3xl border-4 border-banana-gold cursor-pointer hover:scale-105 transition-all shadow-2xl group">
+                                <div class="flex items-center gap-4 mb-3">
+                                    <div class="w-16 h-16 rounded-full bg-banana-gold text-stone-900 flex items-center justify-center text-3xl font-bold shadow-xl animate-wiggle border-3 border-stone-900">
+                                        🦅
+                                    </div>
+                                    <div>
+                                        <h3 class="text-banana-gold font-display font-bold text-xl group-hover:text-white transition-colors">Kuntur, el Cóndor Guía</h3>
+                                        <span class="text-xs font-typewriter text-amber-200 bg-stone-900 px-3 py-1 rounded-full border border-banana-gold">Guardián de los Andes 🏔️</span>
+                                    </div>
+                                </div>
+                                <p class="text-sm font-sans font-semibold text-amber-100 leading-relaxed">"¡Kwai, amiguitos! Vuelo por la Sierra Nevada para ayudarte a descubrir la historia con alegría, justicia y paz."</p>
+                                <div class="mt-4 text-right">
+                                    <span class="inline-block bg-terracotta text-white text-xs font-display font-bold px-4 py-2 rounded-full shadow border-2 border-stone-900"><i class="fas fa-comment-dots mr-1"></i> ¡Hablar con Kuntur!</span>
+                                </div>
+                            </div>
+
+                            <div class="kid-card bg-amber-950 text-white p-6 rounded-3xl border-2 border-amber-400">
+                                <h3 class="text-banana-gold font-display font-bold text-lg mb-2 flex items-center gap-2"><i class="fas fa-shield-alt text-emerald-400"></i> Enfoque Ético y Alegre</h3>
+                                <p class="text-xs font-sans font-semibold text-amber-200 leading-relaxed">Diseñado especialmente para niños: sin violencia gráfica, cultivando la empatía, los derechos humanos y la sonrisa colectiva en Colombia.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="transmedia" class="scroll-mt-24">
+            <div class="text-center mb-12">
+                <span class="font-display text-sm text-terracotta uppercase tracking-widest block mb-2 font-bold">🎒 Mochila Transmedia</span>
+                <h2 class="text-3xl md:text-5xl font-display font-black text-stone-900">¡Explora las 4 Herramientas del Saber!</h2>
+                <p class="text-stone-700 mt-2 font-sans font-semibold text-lg">Haz clic en cada pestaña para descubrir cómo jugamos con los medios.</p>
+                <div class="h-2 w-32 bg-terracotta mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3 mb-8 font-display font-bold">
+                <button onclick="switchTab(1)" id="tab-btn-1" class="kid-btn px-6 py-3 transition-all bg-terracotta text-white shadow-lg text-base">
+                    🎒 1. La Mochila (Físico)
+                </button>
+                <button onclick="switchTab(2)" id="tab-btn-2" class="kid-btn px-6 py-3 transition-all bg-white text-stone-800 border-2 border-stone-900 hover:bg-amber-50 text-base">
+                    🎙️ 2. Voces del Riel (Audio)
+                </button>
+                <button onclick="switchTab(3)" id="tab-btn-3" class="kid-btn px-6 py-3 transition-all bg-white text-stone-800 border-2 border-stone-900 hover:bg-amber-50 text-base">
+                    🎨 3. Arte y Coplas (Visual)
+                </button>
+                <button onclick="switchTab(4)" id="tab-btn-4" class="kid-btn px-6 py-3 transition-all bg-white text-stone-800 border-2 border-stone-900 hover:bg-amber-50 text-base">
+                    💻 4. Revista Web (Digital)
+                </button>
+            </div>
+
+            <div id="tab-content-1" class="transmedia-tab kid-card p-8 lg:p-12 rounded-3xl grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-gradient-to-br from-white to-amber-50">
+                <div>
+                    <span class="text-xs font-display text-terracotta uppercase tracking-wider mb-2 block font-bold">🎒 Mundo Físico y Tradicional</span>
+                    <h3 class="text-2xl lg:text-3xl font-display font-black mb-4 text-stone-900">La Mochila de Fique y el Telegrama</h3>
+                    <p class="text-stone-700 font-sans font-medium mb-6 leading-relaxed text-base">
+                        ¡El proyecto empieza cuando el profe trae a clase una mochila artesanal con un telegrama secreto impreso y una foto antigua del tren bananero!
+                    </p>
+                    <ul class="space-y-3 text-stone-900 font-sans font-bold text-sm">
+                        <li><i class="fas fa-check-circle text-terracotta mr-2 text-lg"></i> Conecta con las artesanías de nuestras regiones.</li>
+                        <li><i class="fas fa-check-circle text-terracotta mr-2 text-lg"></i> Despierta asombro y alegría en todo el salón.</li>
+                        <li><i class="fas fa-check-circle text-terracotta mr-2 text-lg"></i> Introduce la geografía del Magdalena de forma divertida.</li>
+                    </ul>
+                </div>
+                <div class="bg-amber-50 p-8 rounded-3xl border-4 border-dashed border-terracotta text-center shadow-inner">
+                    <p class="font-typewriter text-base text-stone-900 leading-relaxed font-bold">
+                        "... ¡ALERTA! ...<br>
+                        DESDE LA ESTACIÓN DE CIÉNAGA 1928<br>
+                        BUSQUEN LA VERDAD CON ALEGRÍA<br>
+                        ¡CONFIAMOS EN LOS DETECTIVES! ..."
+                    </p>
+                </div>
+            </div>
+
+            <div id="tab-content-2" class="transmedia-tab kid-card p-8 lg:p-12 rounded-3xl grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-gradient-to-br from-white to-sky-50 hidden">
+                <div>
+                    <span class="text-xs font-display text-terracotta uppercase tracking-wider mb-2 block font-bold">🎙️ Mundo Sonoro Regional</span>
+                    <h3 class="text-2xl lg:text-3xl font-display font-black mb-4 text-stone-900">Podcast: "Voces del Magdalena"</h3>
+                    <p class="text-stone-700 font-sans font-medium mb-6 leading-relaxed text-base">
+                        ¡Los estudiantes escriben y graban divertidas radionovelas o décimas cantadas interpretando a los personajes de la época!
+                    </p>
+                    <ul class="space-y-3 text-stone-900 font-sans font-bold text-sm">
+                        <li><i class="fas fa-check-circle text-terracotta mr-2 text-lg"></i> Desarrolla la oralidad, la rima y la expresión artística.</li>
+                        <li><i class="fas fa-check-circle text-terracotta mr-2 text-lg"></i> Utiliza celulares o grabadoras del colegio.</li>
+                        <li><i class="fas fa-check-circle text-terracotta mr-2 text-lg"></i> ¡Se convierte en pista de audio interactiva en la web!</li>
+                    </ul>
+                </div>
+                <div class="bg-stone-900 text-white p-8 rounded-3xl flex flex-col items-center justify-center text-center shadow-xl border-4 border-amber-400">
+                    <div class="w-20 h-20 bg-terracotta rounded-full flex items-center justify-center text-3xl mb-4 shadow-xl animate-pulse border-2 border-stone-900">
+                        🎙️
+                    </div>
+                    <h4 class="font-display font-bold mb-1 text-base text-banana-gold">Audio Escolar Estudiantil</h4>
+                    <p class="text-xs text-amber-100 font-sans mb-4 font-semibold">"¡Por las vías del tren cantamos con alegría y unión..."</p>
+                    <div class="w-full bg-stone-800 h-3 rounded-full overflow-hidden border-2 border-amber-400">
+                        <div class="bg-banana-gold w-4/5 h-full"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-content-3" class="transmedia-tab kid-card p-8 lg:p-12 rounded-3xl grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-gradient-to-br from-white to-yellow-50 hidden">
+                <div>
+                    <span class="text-xs font-display text-terracotta uppercase tracking-wider mb-2 block font-bold">🎨 Mundo Gráfico y Plástico</span>
+                    <h3 class="text-2xl lg:text-3xl font-display font-black mb-4 text-stone-900">Cómics y Cuentos de la Memoria</h3>
+                    <p class="text-stone-700 font-sans font-medium mb-6 leading-relaxed text-base">
+                        ¡Los equipos elaboran viñetas ilustradas inspiradas en el realismo mágico, mostrando faroles, sombreros vueltiaos y la unión pacífica!
+                    </p>
+                    <ul class="space-y-3 text-stone-900 font-sans font-bold text-sm">
+                        <li><i class="fas fa-check-circle text-terracotta mr-2 text-lg"></i> Fomenta la alfabetización visual y el uso de dibujos.</li>
+                        <li><i class="fas fa-check-circle text-terracotta mr-2 text-lg"></i> Sintetiza hechos históricos en historietas divertidas.</li>
+                        <li><i class="fas fa-check-circle text-terracotta mr-2 text-lg"></i> ¡Valora el arte como superpoder de paz!</li>
+                    </ul>
+                </div>
+                <div class="bg-amber-100 p-8 rounded-3xl border-4 border-stone-900 text-center shadow-xl">
+                    <div class="text-5xl mb-3 animate-wiggle">🎨</div>
+                    <h4 class="font-display font-bold text-stone-900 mb-2 text-xl">Creación Artística Colectiva</h4>
+                    <p class="text-sm text-stone-800 font-sans font-semibold">¡Cómics coloridos llenos de identidad, historia y respeto!</p>
+                </div>
+            </div>
+
+            <div id="tab-content-4" class="transmedia-tab kid-card p-8 lg:p-12 rounded-3xl grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-gradient-to-br from-white to-emerald-50 hidden">
+                <div>
+                    <span class="text-xs font-display text-terracotta uppercase tracking-wider mb-2 block font-bold">💻 Mundo Digital Interactivo</span>
+                    <h3 class="text-2xl lg:text-3xl font-display font-black mb-4 text-stone-900">La Revista Digital Colombiana</h3>
+                    <p class="text-stone-700 font-sans font-medium mb-6 leading-relaxed text-base">
+                        ¡Es el producto final que reúne todo el trabajo del mes: portadas periodísticas, mapas, podcasts, infografías y cómics en una sola plataforma web!
+                    </p>
+                    <ul class="space-y-3 text-stone-900 font-sans font-bold text-sm">
+                        <li><i class="fas fa-check-circle text-terracotta mr-2 text-lg"></i> ¡Consolida el trabajo en equipo en un proyecto real!</li>
+                        <li><i class="fas fa-check-circle text-terracotta mr-2 text-lg"></i> ¡Ideal para la feria de saberes familiar!</li>
+                        <li><i class="fas fa-check-circle text-terracotta mr-2 text-lg"></i> ¡Accesible desde cualquier tablet, compu o celular!</li>
+                    </ul>
+                </div>
+                <div class="bg-stone-900 text-white p-8 rounded-3xl text-center shadow-xl border-4 border-emerald-400">
+                    <div class="text-5xl mb-3 animate-bounce">🌐</div>
+                    <h4 class="font-display font-bold mb-2 text-xl text-banana-gold">Publicación Escolar Web</h4>
+                    <p class="text-xs text-amber-100 font-sans mb-4 font-semibold">¡Lista para compartir con papás, profes y amigos!</p>
+                    <span class="inline-block bg-terracotta text-white text-sm px-6 py-3 rounded-full font-display font-bold shadow-lg border-2 border-stone-900">✨ ¡Ver Revista Final!</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="fases" class="scroll-mt-24">
+            <div class="kid-card p-8 lg:p-16 shadow-2xl relative bg-white border-4 border-stone-900">
+                <div class="text-center mb-16">
+                    <span class="font-display text-sm text-terracotta uppercase tracking-widest block mb-2 font-bold">🗺️ Ruta de Aprendizaje</span>
+                    <h2 class="text-3xl md:text-5xl font-display font-black text-stone-900">¡Secuencia Didáctica (4 Semanas)!</h2>
+                    <p class="text-stone-700 mt-2 font-sans font-semibold text-lg">El viaje de aventuras estructurado para aulas en Colombia.</p>
+                </div>
+
+                <div class="relative timeline-line max-w-4xl mx-auto">
+                    <!-- FASE 1 -->
+                    <div class="relative z-10 flex flex-col md:flex-row items-center justify-between mb-16 group">
+                        <div class="order-2 md:order-1 md:w-5/12 ml-12 md:ml-0 md:text-right pr-0 md:pr-10 mt-6 md:mt-0">
+                            <span class="text-xs font-display text-terracotta font-black mb-1 block uppercase tracking-wider">SEMANA 1 🌟</span>
+                            <h3 class="text-2xl font-display font-black mb-2 text-stone-900">La Mochila y el Hallazgo</h3>
+                            <p class="text-stone-700 font-sans font-medium text-sm">Llega la mochila artesanal al salón. Se lee el telegrama inicial. ¡Los equipos investigan el mapa del Magdalena!</p>
+                        </div>
+                        <div class="order-1 md:order-2 absolute left-0 md:left-1/2 transform md:-translate-x-1/2 flex items-center justify-center w-14 h-14 rounded-2xl bg-terracotta text-white shadow-xl border-4 border-stone-900 group-hover:scale-110 transition-transform text-2xl">
+                            🎒
+                        </div>
+                        <div class="order-3 md:order-3 md:w-5/12 ml-12 md:ml-0 pl-0 md:pl-10 mt-4 md:mt-0">
+                            <div class="bg-amber-100 p-4 rounded-2xl border-2 border-stone-900 shadow-sm">
+                                <h4 class="font-display font-bold text-xs mb-1 text-stone-900"><i class="fas fa-star mr-2 text-terracotta"></i>Misión Estudiantil</h4>
+                                <p class="text-xs text-stone-800 font-sans font-semibold">Indagación guiada y creación de la Página 1 de la revista.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FASE 2 -->
+                    <div class="relative z-10 flex flex-col md:flex-row items-center justify-between mb-16 group">
+                        <div class="order-2 md:order-1 md:w-5/12 ml-12 md:ml-0 md:text-right pr-0 md:pr-10 mt-6 md:mt-0">
+                            <div class="bg-amber-100 p-4 rounded-2xl border-2 border-stone-900 shadow-sm hidden md:block">
+                                <h4 class="font-display font-bold text-xs mb-1 text-stone-900"><i class="fas fa-star mr-2 text-terracotta"></i>Creación Transmedia</h4>
+                                <p class="text-xs text-stone-800 font-sans font-semibold">Grabación de podcasts y diseño de infografías sobre derechos.</p>
+                            </div>
+                        </div>
+                        <div class="order-1 md:order-2 absolute left-0 md:left-1/2 transform md:-translate-x-1/2 flex items-center justify-center w-14 h-14 rounded-2xl bg-amber-500 text-white shadow-xl border-4 border-stone-900 group-hover:scale-110 transition-transform text-2xl">
+                            🎙️
+                        </div>
+                        <div class="order-3 md:order-3 md:w-5/12 ml-12 md:ml-0 pl-0 md:pl-10 mt-4 md:mt-0">
+                            <span class="text-xs font-display text-stone-900 font-black mb-1 block uppercase tracking-wider">SEMANA 2 ⚡</span>
+                            <h3 class="text-2xl font-display font-black mb-2 text-stone-900">Escuchar las Voces</h3>
+                            <p class="text-stone-700 font-sans font-medium text-sm">Llegan las peticiones obreras. Los estudiantes debaten su legitimidad, graban radionovelas breves y elaboran carteles.</p>
+                        </div>
+                    </div>
+
+                    <!-- FASE 3 -->
+                    <div class="relative z-10 flex flex-col md:flex-row items-center justify-between mb-16 group">
+                        <div class="order-2 md:order-1 md:w-5/12 ml-12 md:ml-0 md:text-right pr-0 md:pr-10 mt-6 md:mt-0">
+                            <span class="text-xs font-display text-terracotta font-black mb-1 block uppercase tracking-wider">SEMANA 3 🎨</span>
+                            <h3 class="text-2xl font-display font-black mb-2 text-stone-900">El Eco de la Memoria</h3>
+                            <p class="text-stone-700 font-sans font-medium text-sm">Se reflexiona sobre la importancia de la comunicación y el diálogo. Se dibujan los cómics y se arma la revista web.</p>
+                        </div>
+                        <div class="order-1 md:order-2 absolute left-0 md:left-1/2 transform md:-translate-x-1/2 flex items-center justify-center w-14 h-14 rounded-2xl bg-emerald-600 text-white shadow-xl border-4 border-stone-900 group-hover:scale-110 transition-transform text-2xl">
+                            🎨
+                        </div>
+                        <div class="order-3 md:order-3 md:w-5/12 ml-12 md:ml-0 pl-0 md:pl-10 mt-4 md:mt-0">
+                            <div class="bg-amber-100 p-4 rounded-2xl border-2 border-stone-900 shadow-sm">
+                                <h4 class="font-display font-bold text-xs mb-1 text-stone-900"><i class="fas fa-star mr-2 text-terracotta"></i>Punto de Giro</h4>
+                                <p class="text-xs text-stone-800 font-sans font-semibold">Diseño del cómic escolar y maquetación web final.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FASE 4 -->
+                    <div class="relative z-10 flex flex-col md:flex-row items-center justify-between group">
+                        <div class="order-2 md:order-1 md:w-5/12 ml-12 md:ml-0 md:text-right pr-0 md:pr-10 mt-6 md:mt-0">
+                            <div class="bg-amber-100 p-4 rounded-2xl border-2 border-stone-900 shadow-sm hidden md:block">
+                                <h4 class="font-display font-bold text-xs mb-1 text-stone-900"><i class="fas fa-star mr-2 text-terracotta"></i>Cosecha del Proyecto</h4>
+                                <p class="text-xs text-stone-800 font-sans font-semibold">Muestra pedagógica abierta y redacción del editorial colectivo.</p>
+                            </div>
+                        </div>
+                        <div class="order-1 md:order-2 absolute left-0 md:left-1/2 transform md:-translate-x-1/2 flex items-center justify-center w-14 h-14 rounded-2xl bg-banana-gold text-stone-900 shadow-xl border-4 border-stone-900 group-hover:scale-110 transition-transform text-2xl font-bold">
+                            🏆
+                        </div>
+                        <div class="order-3 md:order-3 md:w-5/12 ml-12 md:ml-0 pl-0 md:pl-10 mt-4 md:mt-0">
+                            <span class="text-xs font-display text-stone-900 font-black mb-1 block uppercase tracking-wider">SEMANA 4 🚀</span>
+                            <h3 class="text-2xl font-display font-black mb-2 text-stone-900">La Cosecha de la Verdad</h3>
+                            <p class="text-stone-700 font-sans font-medium text-sm">"Feria de Periodismo Escolar". Cada agencia expone su revista web. ¡Celebración de la paz, la memoria y el futuro!</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="evaluacion" class="scroll-mt-24">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-5xl font-display font-black text-stone-900">🏆 Evaluación Formativa y Cosecha Dorada</h2>
+                <p class="text-stone-700 mt-2 font-sans font-semibold text-lg">Haz clic en cada medalla para ver las orientaciones del docente.</p>
+                <div class="h-2 w-32 bg-terracotta mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="kid-card shadow-2xl rounded-3xl overflow-hidden border-4 border-stone-900 bg-white">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-stone-900 text-white font-display text-sm md:text-base">
+                                <th class="p-4 md:p-6 border-b-2 border-amber-500 w-1/4">Criterio de Misión</th>
+                                <th class="p-4 md:p-6 border-b-2 border-amber-500 border-l-2 border-stone-800">🌱 Semilla (Inicial)</th>
+                                <th class="p-4 md:p-6 border-b-2 border-amber-500 border-l-2 border-stone-800">🌿 Brotes (Esperado)</th>
+                                <th class="p-4 md:p-6 border-b-2 border-amber-500 border-l-2 border-stone-800 bg-terracotta/20 text-banana-gold font-bold">✨ Cosecha Dorada (Destacado)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-stone-900 text-sm md:text-base font-sans font-semibold">
+                            <tr onclick="showRubricFeedback('Rigor Histórico', 'Evalúa la capacidad de comprender los actores sociales de 1928 sin confusiones conceptuales en el contexto colombiano.')" class="hover:bg-amber-50 transition-colors cursor-pointer border-b-2 border-stone-200">
+                                <td class="p-4 md:p-6 font-display font-bold text-stone-900"><i class="fas fa-landmark text-terracotta mr-2"></i> Rigor Histórico</td>
+                                <td class="p-4 md:p-6 border-l-2 border-stone-200 text-xs md:text-sm">Menciona que hubo huelga pero confunde actores y lugares.</td>
+                                <td class="p-4 md:p-6 border-l-2 border-stone-200 text-xs md:text-sm">Identifica a la empresa, obreros y peticiones principales.</td>
+                                <td class="p-4 md:p-6 border-l-2 border-stone-200 text-xs md:text-sm bg-terracotta/10 font-bold">Explica con claridad el contexto económico, causas y trascendencia.</td>
+                            </tr>
+                            <tr onclick="showRubricFeedback('Empatía y Voz (Audio)', 'Valora la sensibilidad al interpretar y transmitir la perspectiva de las familias trabajadoras.')" class="hover:bg-amber-50 transition-colors cursor-pointer border-b-2 border-stone-200">
+                                <td class="p-4 md:p-6 font-display font-bold text-stone-900"><i class="fas fa-heart text-terracotta mr-2"></i> Empatía (Audio)</td>
+                                <td class="p-4 md:p-6 border-l-2 border-stone-200 text-xs md:text-sm">Lee sin expresión ni conexión emocional con el rol.</td>
+                                <td class="p-4 md:p-6 border-l-2 border-stone-200 text-xs md:text-sm">Graba audio asumiendo con respeto el rol de trabajador.</td>
+                                <td class="p-4 md:p-6 border-l-2 border-stone-200 text-xs md:text-sm bg-terracotta/10 font-bold">Transmite profunda empatía y argumenta el valor de la dignidad laboral.</td>
+                            </tr>
+                            <tr onclick="showRubricFeedback('Narrativa Visual y Plástica', 'Revisa la coherencia estética, la creatividad y el respeto al tono pacífico en los cómics.')" class="hover:bg-amber-50 transition-colors cursor-pointer border-b-2 border-stone-200">
+                                <td class="p-4 md:p-6 font-display font-bold text-stone-900"><i class="fas fa-paint-brush text-terracotta mr-2"></i> Narrativa Visual</td>
+                                <td class="p-4 md:p-6 border-l-2 border-stone-200 text-xs md:text-sm">Dibujos desconectados o sin relación con la historia.</td>
+                                <td class="p-4 md:p-6 border-l-2 border-stone-200 text-xs md:text-sm">Viñetas que ilustran la huelga y la solidaridad escolar.</td>
+                                <td class="p-4 md:p-6 border-l-2 border-stone-200 text-xs md:text-sm bg-terracotta/10 font-bold">Narrativa visual fluida, rica en identidad y con un profundo mensaje de paz.</td>
+                            </tr>
+                            <tr onclick="showRubricFeedback('Trabajo Colaborativo', 'Mide la sinergia, el apoyo y la distribución de roles dentro de la agencia de detectives.')" class="hover:bg-amber-50 transition-colors cursor-pointer">
+                                <td class="p-4 md:p-6 font-display font-bold text-stone-900"><i class="fas fa-users text-terracotta mr-2"></i> Trabajo en Equipo</td>
+                                <td class="p-4 md:p-6 border-l-2 border-stone-200 text-xs md:text-sm">Grupo fragmentado, producto final incompleto.</td>
+                                <td class="p-4 md:p-6 border-l-2 border-stone-200 text-xs md:text-sm">Todos los integrantes aportan y entregan sus secciones a tiempo.</td>
+                                <td class="p-4 md:p-6 border-l-2 border-stone-200 text-xs md:text-sm bg-terracotta/10 font-bold">Roles claros, gran sincronía, apoyo mutuo y diseño integrado.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="kid-card bg-amber-100 rounded-3xl p-8 lg:p-12 border-4 border-stone-900 flex flex-col md:flex-row gap-8 items-center justify-between shadow-xl">
+            <div class="flex gap-6 items-center">
+                <div class="bg-stone-900 text-banana-gold w-20 h-20 rounded-2xl flex items-center justify-center flex-shrink-0 text-4xl shadow-lg border-2 border-amber-400 animate-wiggle">
+                    🍌
+                </div>
+                <div>
+                    <h3 class="text-2xl md:text-3xl font-display font-black mb-2 text-stone-900">¡Adaptable para Todas las Regiones!</h3>
+                    <p class="text-stone-800 font-sans mb-1 text-base font-semibold">
+                        <strong>¿Sin internet en el aula?</strong> ¡Convierte la revista digital en un periódico mural en papel kraft con radioteatro en vivo!
+                    </p>
+                    <p class="text-stone-800 font-sans text-base font-semibold">
+                        Inclusión y diversión garantizadas para cualquier colegio de Colombia.
+                    </p>
+                </div>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3 flex-shrink-0">
+                <button onclick="window.print()" class="kid-btn bg-terracotta hover:bg-rose-600 text-white font-display font-bold py-4 px-8 shadow transition-all flex items-center gap-3 text-lg">
+                    <i class="fas fa-print text-banana-gold"></i> ¡Imprimir Guía!
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="interactive-modal" class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="kid-card bg-white rounded-3xl max-w-lg w-full p-8 shadow-2xl relative border-4 border-stone-900 transform transition-all animate-bounce-slow">
+            <button onclick="closeModal()" class="absolute top-6 right-6 text-stone-900 hover:text-terracotta text-2xl font-bold">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="modal-icon" class="w-14 h-14 bg-terracotta text-white rounded-2xl flex items-center justify-center text-3xl mb-4 shadow border-2 border-stone-900">
+                ⭐
+            </div>
+            <h3 id="modal-title" class="text-2xl md:text-3xl font-display font-black text-stone-900 mb-3">Título del Modal</h3>
+            <p id="modal-text" class="text-stone-800 font-sans font-semibold leading-relaxed mb-6 text-base">Contenido detallado.</p>
+            <button onclick="closeModal()" class="kid-btn w-full bg-stone-900 hover:bg-stone-800 text-white font-display font-bold py-4 rounded-full transition-all shadow-lg text-lg">
+                ¡Entendido, Detective! 🚀
+            </button>
+        </div>
+    </div>
+
+    <div id="condor-chat-modal" class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="kid-card bg-gradient-to-br from-stone-900 to-amber-950 text-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative border-4 border-banana-gold">
+            <button onclick="closeCondorChat()" class="absolute top-5 right-5 text-banana-gold hover:text-white text-2xl font-bold">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="flex items-center gap-4 mb-4 pb-4 border-b-2 border-amber-600">
+                <div class="w-16 h-16 rounded-full bg-banana-gold text-stone-900 flex items-center justify-center text-3xl font-bold shadow-xl animate-wiggle flex-shrink-0 border-3 border-stone-900">
+                    🦅
+                </div>
+                <div>
+                    <h3 class="text-2xl font-display font-bold text-banana-gold">Kuntur, el Cóndor Guía</h3>
+                    <span class="text-xs font-typewriter text-amber-200">¡Tu amigo animado en esta aventura!</span>
+                </div>
+            </div>
+            
+            <div id="condor-dialogue-box" class="bg-stone-900 border-3 border-amber-400 p-5 rounded-2xl font-sans font-bold text-base sm:text-lg text-amber-100 min-h-[120px] flex items-center leading-relaxed mb-6 shadow-inner">
+                ¡Hola, detective! Vuelo desde la hermosa Sierra Nevada de Santa Marta para acompañarte. ¿De qué te gustaría hablar hoy sobre nuestra historia?
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 font-display font-bold text-xs sm:text-sm">
+                <button onclick="condorSpeak(1)" class="kid-btn p-3 bg-amber-900 hover:bg-terracotta text-left rounded-2xl border-2 border-amber-400 transition-all shadow text-white">
+                    🏔️ Cuéntame sobre el Magdalena en 1928
+                </button>
+                <button onclick="condorSpeak(2)" class="kid-btn p-3 bg-amber-900 hover:bg-terracotta text-left rounded-2xl border-2 border-amber-400 transition-all shadow text-white">
+                    🎒 ¿Cómo armamos nuestra mochila?
+                </button>
+                <button onclick="condorSpeak(3)" class="kid-btn p-3 bg-amber-900 hover:bg-terracotta text-left rounded-2xl border-2 border-amber-400 transition-all shadow text-white">
+                    ✊ ¿Por qué es importante la paz?
+                </button>
+                <button onclick="condorSpeak(4)" class="kid-btn p-3 bg-amber-900 hover:bg-terracotta text-left rounded-2xl border-2 border-amber-400 transition-all shadow text-white">
+                    ✨ ¡Dame un consejo detective!
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-stone-900 text-stone-300 py-12 text-center mt-12 border-t-8 border-banana-gold font-sans font-semibold">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-center gap-3 mb-6">
+                <div class="w-10 h-10 bg-terracotta text-white rounded-2xl flex items-center justify-center font-display font-bold text-xl border-2 border-amber-300">
+                    🍌
+                </div>
+                <span class="font-display font-black text-2xl text-white tracking-wider">¡EXTRA, COLOMBIA! Kids</span>
+            </div>
+            <p class="mb-2 text-base text-amber-200">Aventura Transmedia Educativa basada en la memoria histórica nacional.</p>
+            <p class="text-xs text-stone-400 font-typewriter">República de Colombia • Educación y Memoria Viva • 2026</p>
+        </div>
+    </footer>
+
+    <script>
+        // Telegram simulator logic
+        const telegrams = {
+            1: "¡ATENCIÓN ESTACIÓN CIÉNAGA 1928! 🚂 Los trenes de la compañía cargan bananos hacia el mar Caribe. Las familias esperan respuestas sobre sus contratos y su dignidad. ¡STOP!",
+            2: "¡PLIEGO DE PETICIONES URGENTE! 📜 1. Seguro médico obligatorio. 2. Fin de los vales de comisariato en papel. 3. Descanso dominical pago para los jornaleros. ¡STOP!",
+            3: "¡ALERTA EN LAS PLAZAS! 🌟 Las líneas telegráficas transmiten con alegría. La memoria nunca se borra. ¡Confiamos en los jóvenes detectives de las escuelas de Colombia! ¡STOP!"
+        };
+
+        function loadTelegram(id) {
+            for(let i=1; i<=3; i++) {
+                document.getElementById('btn-tel-'+i).classList.remove('border-banana-gold', 'bg-amber-700');
+                document.getElementById('btn-tel-'+i).classList.add('bg-amber-900/80', 'border-amber-400');
+            }
+            document.getElementById('btn-tel-'+id).classList.remove('border-amber-400', 'bg-amber-900/80');
+            document.getElementById('btn-tel-'+id).classList.add('border-banana-gold', 'bg-amber-700');
+
+            const screen = document.getElementById('telegram-screen');
+            screen.style.opacity = '0.3';
+            setTimeout(() => {
+                screen.innerText = telegrams[id];
+                screen.style.opacity = '1';
+            }, 200);
+        }
+
+        const condorMessages = {
+            1: "¡En 1928, las tierras del Magdalena vibraban con el paso del tren bananero! Los trabajadores exigían derechos justos en Ciénaga, y los telegramas llevaban la voz de pueblo en pueblo.",
+            2: "¡Tu mochila es mágica! Guarda en ella coplas, crónicas escritas por ti, grabaciones de audio con la 'Voz del Magdalena' y dibujos llenos de color e identidad.",
+            3: "¡La protesta pacífica y el diálogo son herramientas poderosas para construir paz! Como lo demuestran las marchas escolares y de la juventud en nuestra historia, escuchar al otro es sanar a Colombia.",
+            4: "¡Atención detective! Nunca te quedes con una sola versión de los hechos. Investiga con fuentes, escucha los relatos de tus abuelos y trabaja siempre en equipo con tu agencia."
+        };
+
+        function openCondorChat() {
+            document.getElementById('condor-chat-modal').classList.remove('hidden');
+        }
+
+        function closeCondorChat() {
+            document.getElementById('condor-chat-modal').classList.add('hidden');
+        }
+
+        function condorSpeak(optionId) {
+            const dialogueBox = document.getElementById('condor-dialogue-box');
+            dialogueBox.style.opacity = '0.2';
+            setTimeout(() => {
+                dialogueBox.innerText = condorMessages[optionId];
+                dialogueBox.style.opacity = '1';
+            }, 180);
+        }
+
+        function playMorseSound() {
+            try {
+                const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                const oscillator = audioCtx.createOscillator();
+                const gainNode = audioCtx.createGain();
+                oscillator.type = 'sine';
+                oscillator.frequency.setValueAtTime(650, audioCtx.currentTime);
+                gainNode.gain.setValueAtTime(0.08, audioCtx.currentTime);
+                oscillator.connect(gainNode);
+                gainNode.connect(audioCtx.destination);
+                oscillator.start();
+                setTimeout(() => { oscillator.stop(); }, 450);
+            } catch(e) {
+                console.log("Audio context not supported or blocked");
+            }
+        }
+
+        // Transmedia Tabs logic
+        function switchTab(tabId) {
+            for(let i=1; i<=4; i++) {
+                document.getElementById('tab-content-'+i).classList.add('hidden');
+                document.getElementById('tab-btn-'+i).classList.remove('bg-terracotta', 'text-white', 'shadow-lg');
+                document.getElementById('tab-btn-'+i).classList.add('bg-white', 'text-stone-800', 'border-2', 'border-stone-900');
+            }
+            document.getElementById('tab-content-'+tabId).classList.remove('hidden');
+            document.getElementById('tab-btn-'+tabId).classList.remove('bg-white', 'text-stone-800', 'border-2', 'border-stone-900');
+            document.getElementById('tab-btn-'+tabId).classList.add('bg-terracotta', 'text-white', 'shadow-lg');
+        }
+
+        // Modal logic
+        function openCardModal(title, text) {
+            document.getElementById('modal-title').innerText = title;
+            document.getElementById('modal-text').innerText = text;
+            document.getElementById('interactive-modal').classList.remove('hidden');
+        }
+
+        function showRubricFeedback(criterion, advice) {
+            document.getElementById('modal-title').innerText = "Criterio: " + criterion;
+            document.getElementById('modal-text').innerText = "Orientación pedagógica para el docente: " + advice;
+            document.getElementById('interactive-modal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('interactive-modal').classList.add('hidden');
+        }
+
+        // Trivia Quiz Data & Logic (Kid-friendly 7 questions)
+        const quizData = [
+            {
+                question: "🍌 ¿Cuál era el nombre de la compañía multinacional norteamericana que operaba los cultivos de banano en el Magdalena en 1928?",
+                options: [
+                    "United Fruit Company",
+                    "Standard Oil Company",
+                    "Chiquita Banana Corporation",
+                    "Magdalena Steamship Line"
+                ],
+                correct: 0,
+                explanation: "¡Correcto! La United Fruit Company controlaba la producción y exportación del banano en la región caribeña de nuestro país."
+            },
+            {
+                question: "🚂 ¿En qué municipio del departamento del Magdalena ocurrieron las principales concentraciones obreras de diciembre de 1928?",
+                options: [
+                    "Barranquilla",
+                    "Ciénaga",
+                    "Cartagena",
+                    "Valledupar"
+                ],
+                correct: 1,
+                explanation: "¡Correcto! Ciénaga fue el epicentro histórico donde miles de trabajadores y familias se congregaron."
+            },
+            {
+                question: "📜 ¿Cuál de las siguientes exigencias hacía parte del pliego de peticiones de los trabajadores bananeros?",
+                options: [
+                    "Viajes gratis en avión a Estados Unidos",
+                    "Pago exclusivo en fichas o vales de comisariato",
+                    "Seguro médico obligatorio y fin de los vales",
+                    "Reducción de la jornada a solo 2 horas diarias"
+                ],
+                correct: 2,
+                explanation: "¡Correcto! Los trabajadores exigían abolir los vales de comisariato que solo servían en las tiendas de la empresa y contar con asistencia médica real."
+            },
+            {
+                question: "🤝 ¿Por qué la compañía multinacional argumentaba legalmente que no tenía trabajadores directos en las plantaciones?",
+                options: [
+                    "Porque los empleados eran voluntarios de la Cruz Roja",
+                    "Porque subcontrataba a través de terceros para esquivar responsabilidades laborales",
+                    "Porque el gobierno prohibía contratar colombianos",
+                    "Porque las bananeras se cultivaban de forma totalmente automatizada"
+                ],
+                correct: 1,
+                explanation: "¡Correcto! La multinacional utilizaba la subcontratación mediante intermediarios para no reconocerse como empleadora directa."
+            },
+            {
+                question: "⚡ ¿Qué medio de comunicación clave usaban los lugareños y telegrafistas para alertar a los pueblos vecinos a pesar del bloqueo?",
+                options: [
+                    "Señales de humo en la Sierra Nevada",
+                    "El sistema de telégrafos y el intercambio de mensajes cifrados",
+                    "Mensajeros en bicicleta a través del mar",
+                    "Emisoras de radio FM de alta potencia"
+                ],
+                correct: 1,
+                explanation: "¡Correcto! El telégrafo (como el de Ciénaga y Aracataca) fue la herramienta fundamental de transmisión de información en la época."
+            },
+            {
+                question: "⚖️ ¿Qué figura política e investigadora de la historia nacional realizó un célebre debate en el Congreso denunciando los hechos trágicos de 1929?",
+                options: [
+                    "Jorge Eliécer Gaitán",
+                    "Rafael Uribe Uribe",
+                    "Alfonso López Pumarejo",
+                    "Luis Carlos Galán"
+                ],
+                correct: 0,
+                explanation: "¡Correcto! Jorge Eliécer Gaitán lideró un contundente debate parlamentario visibilizando la magnitud de la represión estatal."
+            },
+            {
+                question: "🕵️‍♂️ ¿Por qué el proyecto educativo propone que los estudiantes actúen como 'Detectives de la Memoria'?",
+                options: [
+                    "Para resolver un crimen de misterio ficticio moderno",
+                    "Para investigar la historia mediante fuentes, empatía y periodismo escolar sin violencia gráfica",
+                    "Para competir en videojuegos en línea en equipo",
+                    "Para aprender únicamente a usar cámaras de televisión"
+                ],
+                correct: 1,
+                explanation: "¡Correcto! Fomenta la empatía histórica, el pensamiento crítico y la construcción de memoria de manera segura y pedagógica para los niños."
+            }
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+        let answered = false;
+
+        function loadQuizQuestion() {
+            answered = false;
+            const q = quizData[currentQuestion];
+            document.getElementById('quiz-progress-text').innerText = `Pregunta ${currentQuestion + 1} de ${quizData.length}`;
+            document.getElementById('quiz-score-live').innerText = `Puntaje: ${score} 🏆`;
+            document.getElementById('quiz-bar').style.width = `${((currentQuestion + 1) / quizData.length) * 100}%`;
+            document.getElementById('quiz-question').innerText = q.question;
+            
+            const optionsContainer = document.getElementById('quiz-options');
+            optionsContainer.innerHTML = '';
+            
+            q.options.forEach((opt, index) => {
+                const btn = document.createElement('button');
+                btn.className = "w-full text-left p-4 md:p-5 rounded-2xl border-3 border-stone-900 hover:border-terracotta bg-white hover:bg-amber-50 transition-all font-display font-bold text-stone-900 flex items-center justify-between shadow-md text-base md:text-lg";
+                btn.innerHTML = `<span>${opt}</span> <i class="fas fa-circle text-xs text-stone-400"></i>`;
+                btn.onclick = () => selectQuizOption(index, btn);
+                optionsContainer.appendChild(btn);
+            });
+
+            document.getElementById('quiz-feedback').classList.add('hidden');
+            document.getElementById('quiz-next-btn').classList.add('hidden');
+        }
+
+        function selectQuizOption(selectedIndex, btnElement) {
+            if (answered) return;
+            answered = true;
+
+            const q = quizData[currentQuestion];
+            const options = document.getElementById('quiz-options').children;
+
+            if (selectedIndex === q.correct) {
+                score++;
+                btnElement.classList.remove('bg-white', 'border-stone-900');
+                btnElement.classList.add('bg-emerald-100', 'border-emerald-700', 'text-emerald-900');
+                btnElement.querySelector('i').className = "fas fa-check-circle text-emerald-700 text-xl";
+            } else {
+                btnElement.classList.remove('bg-white', 'border-stone-900');
+                btnElement.classList.add('bg-rose-100', 'border-rose-700', 'text-rose-900');
+                btnElement.querySelector('i').className = "fas fa-times-circle text-rose-700 text-xl";
+                
+                options[q.correct].classList.remove('bg-white', 'border-stone-900');
+                options[q.correct].classList.add('bg-emerald-100', 'border-emerald-700', 'text-emerald-900');
+                options[q.correct].querySelector('i').className = "fas fa-check-circle text-emerald-700 text-xl";
+            }
+
+            const feedbackBox = document.getElementById('quiz-feedback');
+            feedbackBox.className = selectedIndex === q.correct ? 
+                "p-5 rounded-2xl mb-6 text-base font-sans font-bold bg-emerald-100 text-emerald-900 border-2 border-stone-900 block" :
+                "p-5 rounded-2xl mb-6 text-base font-sans font-bold bg-amber-100 text-amber-900 border-2 border-stone-900 block";
+            feedbackBox.innerHTML = `<i class="fas fa-info-circle mr-2 text-lg"></i> ${q.explanation}`;
+            
+            document.getElementById('quiz-score-live').innerText = `Puntaje: ${score} 🏆`;
+            document.getElementById('quiz-next-btn').classList.remove('hidden');
+        }
+
+        function nextQuizQuestion() {
+            currentQuestion++;
+            if (currentQuestion < quizData.length) {
+                loadQuizQuestion();
+            } else {
+                showQuizResults();
+            }
+        }
+
+        function showQuizResults() {
+            document.getElementById('quiz-container').classList.add('hidden');
+            document.getElementById('quiz-results').classList.remove('hidden');
+            document.getElementById('quiz-final-score').innerText = `Puntaje Final: ${score} de ${quizData.length} 🏆`;
+            
+            const msg = document.getElementById('quiz-final-message');
+            if (score === quizData.length) {
+                msg.innerText = "¡Impecable! Demuestras un súper conocimiento de nuestra historia y del Magdalena con honores estelares.";
+            } else if (score >= 4) {
+                msg.innerText = "¡Muy bien! Tienes bases históricas geniales para liderar tu agencia en el aula de clases.";
+            } else {
+                msg.innerText = "¡Buen intento! Te invitamos a explorar de nuevo las secciones de la aventura para redescubrir nuestra memoria.";
+            }
+        }
+
+        function restartQuiz() {
+            currentQuestion = 0;
+            score = 0;
+            document.getElementById('quiz-results').classList.add('hidden');
+            document.getElementById('quiz-container').classList.remove('hidden');
+            loadQuizQuestion();
+        }
+
+        window.onload = function() {
+            loadTelegram(1);
+            loadQuizQuestion();
+        };
+    </script>
+</body>
+</html>
